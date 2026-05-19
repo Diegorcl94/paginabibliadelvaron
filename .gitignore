@@ -1,0 +1,9 @@
+*.log
+*.tmp
+.env
+.DS_Store
+Thumbs.db
+uploads/docs/*
+uploads/perfiles/*
+!uploads/docs/.gitkeep
+!uploads/perfiles/.gitkeep
